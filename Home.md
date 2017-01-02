@@ -5,3 +5,5 @@ The purpose of this repository is to keep a record of everything I've learned fr
 I will make edits from time-to-time in order to make the content a more reliable tool.
 
 If you see anything that might benefit you, please feel free to use it. Also if you notice anything that might strengthen this work, please contact me. 
+
+## Contact Me
