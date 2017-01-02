@@ -22,4 +22,3 @@ have a slash after their opening angle bracket.
 Create different levels of Heading elements by using h1, h2, h3, h4, h5, h6 which will result on different sizes.
 * `<h1>Hello World</h1>`
 * `<h2>CatPhotoApp</h2>`
-https://github.com/emlk99/emlk99.github.io/wiki/HTML-&-CSS
