@@ -2,9 +2,11 @@
 
 The purpose of this repository is to keep a record of everything I've learned from FreeCodeCamp. I decided to use a wiki because it's a great tool to display my work. 
 
-I will make edits from time-to-time in order to make the content a more reliable tool.
+I will make edits from time-to-time in order to update what I accomplish in the exercises.
 
 If you see anything that might benefit you, please feel free to use it. Also if you notice anything that might strengthen this work, please contact me. 
+
+Thanks.
 
 ## Contact Me
 **Emmanuel M.L. Knowles**
