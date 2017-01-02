@@ -11,5 +11,5 @@ If you see anything that might benefit you, please feel free to use it. Also if 
 
 ![](https://avatars2.githubusercontent.com/u/21299397?v=3&s=128)
 
-[Github](https://github.com/emlk99) **|** [FreeCodeCamp](https://www.freecodecamp.com/emlk99) **|** [LinkedIn](https://www.linkedin.com/in/emmanuelknowles?trk=hp-identity-photo) **|** [E-mail](https://emlk99@gmail.com)
+[Github](https://github.com/emlk99) **|** [FreeCodeCamp](https://www.freecodecamp.com/emlk99) **|** [LinkedIn](https://www.linkedin.com/in/emmanuelknowles?trk=hp-identity-photo) **|** [E-mail](https://mailto:emlk99@gmail.com)
 
