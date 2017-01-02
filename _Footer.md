@@ -1,1 +1,1 @@
-Thanks for hanging out. Click <a href="https://github.com/emlk99/emlk99.github.io/wiki#welcome">here</a> to go to the top. See ya!
+Thanks for hanging out. Click <a href="https://github.com/emlk99/emlk99.github.io/wiki#welcome">here</a> to go home. See ya!
