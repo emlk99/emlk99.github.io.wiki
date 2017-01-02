@@ -17,3 +17,9 @@ Note that the only difference between opening tags and closing tags is that clos
 have a slash after their opening angle bracket.
 
 ***
+
+## Headline with the h2 Element
+Create different levels of Heading elements by using h1, h2, h3, h4, h5, h6 which will result on different sizes.
+* `<h1>Hello World</h1>`
+* `<h2>CatPhotoApp</h2>`
+https://github.com/emlk99/emlk99.github.io/wiki/HTML-&-CSS
