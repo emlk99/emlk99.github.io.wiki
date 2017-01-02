@@ -7,4 +7,4 @@ I will make edits from time-to-time in order to make the content a more reliable
 If you see anything that might benefit you, please feel free to use it. Also if you notice anything that might strengthen this work, please contact me. 
 
 ## Contact Me
-****Emmanuel M.L. Knowles
+**Emmanuel M.L. Knowles**
