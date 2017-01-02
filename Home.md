@@ -1,6 +1,6 @@
 # Welcome
 
-The purpose of this repository is to keep a record of everything I've learned from FreeCodeCamp. I decided to use a wiki because it's a great tool to display my work. You will find the code within the correct directories in case you want to see it. 
+The purpose of this repository is to keep a record of everything I've learned from FreeCodeCamp. I decided to use a wiki because it's a great tool to display my work. 
 
 I will make edits from time-to-time in order to make the content a more reliable tool.
 
